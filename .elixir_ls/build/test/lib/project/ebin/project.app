@@ -1,0 +1,12 @@
+{application,project,
+             [{modules,['Elixir.ExMon','Elixir.ExMon.Game',
+                        'Elixir.ExMon.Game.Actions',
+                        'Elixir.ExMon.Game.Actions.Attack',
+                        'Elixir.ExMon.Game.Actions.Heal',
+                        'Elixir.ExMon.Game.Status','Elixir.ExMon.Player',
+                        'Elixir.Project']},
+              {optional_applications,[]},
+              {applications,[kernel,stdlib,elixir,logger]},
+              {description,"project"},
+              {registered,[]},
+              {vsn,"0.1.0"}]}.
